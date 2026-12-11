@@ -8,18 +8,22 @@ Entry for the [Restart Required to Update: The Honest One-Line Popup](https://ma
 
 ## The line
 
-> Restart required: we waited until your unsaved doc, 40 tabs, and 9-minute deadline aligned to install an AI button you'll never press. [Restart now] [Pretend 4 minutes is a choice]
+> Restart required: we waited until your unsaved doc, 40 tabs, and 9-minute deadline aligned, just to install one more AI button you'll never press. [Restart now] [Pretend 4 minutes is a choice]
 
-(180 characters, one line.)
+(192 characters, one line.)
 
 ## Why this angle
 
 Most honest-popup jokes just say the update is useless or badly timed. This one
 makes the popup confess: it *waited* — the interruption was scheduled for the
-exact moment an unsaved doc, 40 tabs, and a 9-minute deadline lined up, all to
-install an AI button nobody will press. The buttons finish the joke: the snooze
-option admits the choice was never real. Timing, pointless payload, and fake
-agency in one breath.
+exact moment an unsaved doc, 40 tabs, and a 9-minute deadline lined up, all
+*just* to install one more AI button nobody will press. The buttons finish the
+joke: the snooze option admits the choice was never real. Timing, pointless
+payload, and fake agency in one breath.
+
+`main.py` builds the line from three named parts — `SETUP`, `PAYLOAD`, and
+`BUTTONS` — and validates each part plus the assembled line (single line,
+1–199 characters, no double spaces, exactly two buttons) before writing.
 
 ## Run
 
